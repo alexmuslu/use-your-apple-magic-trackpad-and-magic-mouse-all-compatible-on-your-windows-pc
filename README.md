@@ -3,7 +3,7 @@
 Make your Apple Magic Trackpad and Apple Mouse all compatible on your Windows PC. You won't need to pay for third-party drivers. Apple already got it. And I'll lead you to do a little nerdy job.
 
 ---
-1. **Download 7zip to your Windows PC first. [7-zip.org](http://7-zip.org) Mind choosing the right option depending your current type of Windows.**
+1. **Download 7zip to your Windows PC first. [7-zip.org](http://7-zip.org). Mind choosing the right option depending on your current type of Windows.**
 
 <img width="1261" height="1262" alt="image" src="https://github.com/user-attachments/assets/6a87263f-66c9-44e8-8ff2-ead851a8d15f" />
 
